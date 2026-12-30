@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300">
+<defs>
+ <linearGradient id="sun" x2=".1" y2="1"><stop stop-color="#ffcb54"/><stop offset="1" stop-color="#ffe895"/></linearGradient>
+ <g id="pine"><path fill="#328775" d="M0 0l-19 42h9l-21 30h16l-22 32h74L16 72h14L10 42h9Z"/><path fill="#1e6e5c" d="M0 0v104h37L16 72h14L10 42h9Z"/></g>
+ <g id="daisy"><path d="M0 0q-11-13 0-13T2-1q14-9 12 0T2 1Q13 14 1 14T0 1q-14 9-14 0T0 0" fill="#fffcdd"/><circle r="4" fill="#f6b631"/></g>
+ <path id="cloud" fill="white" d="M0 0q-9-20 21-20C21-47 60-52 67-21Q87-29 91-11Q109-14 107 0Z"/>
+</defs>
+<circle cx="418" cy="99" r="73" fill="url(#sun)"/>
+<use href="#cloud" transform="translate(442 79) scale(.93)"/><use href="#cloud" transform="translate(81 94) scale(.73)"/>
+<path d="M34 239Q132 131 242 179L358 203Q478 105 618 121V300H34" fill="#a1d5b7"/>
+<path d="M59 197Q175 119 344 222Q481 132 600 166V300H59" fill="#73bda4"/>
+<use href="#pine" transform="translate(536 67) scale(1.35)"/><use href="#pine" transform="translate(592 125) scale(.9)"/><use href="#pine" transform="translate(482 142) scale(.65)"/>
+<path d="M0 278Q70 184 230 211Q513 170 600 223V300H0" fill="#99cd74"/>
+<path d="M0 300Q91 225 244 247T600 233V300" fill="#60aa6e"/>
+<g stroke="#236659" fill="none" stroke-width="2.7" stroke-linecap="round"><path d="M206 51q9-4 16 6 3-13 14-14M241 23q7 0 10 6 4-9 11-8M495 102q7-4 11 3 5-10 12-9"/></g>
+<ellipse cx="317" cy="273" rx="183" ry="17" fill="#388565" opacity=".55"/>
+<g transform="rotate(-15 406 200)"><path fill="#df5930" d="M359 251Q403 298 472 257C528 225 497 166 529 146Q456 128 432 189Q412 233 361 209Z"/><path fill="#fff2cc" d="M529 146Q505 160 505 201L486 188 484 205 463 180 445 184 449 159Q479 134 529 146"/></g>
+<path d="M262 263Q234 133 338 130Q421 145 406 261Z" fill="#227a65"/>
+<path d="M244 98Q223 69 239 18Q274 24 290 54Q324 44 359 54Q382 19 419 13Q432 77 410 100L437 146Q385 190 326 190Q257 189 213 148Z" fill="#f47838"/>
+<path d="M249 82Q241 57 248 36Q266 40 279 61M376 60Q394 36 409 34Q414 52 404 79" fill="#9a4030"/>
+<path fill="#ffecce" d="M220 132Q254 102 323 141Q393 100 429 131L437 146Q387 193 326 192Q259 191 213 148Z"/>
+<g fill="#392f2b"><ellipse cx="278" cy="110" rx="6" ry="10"/><ellipse cx="373" cy="110" rx="6" ry="10"/><path d="M315 137Q324 132 335 137Q335 143 325 148Q316 144 315 137"/></g>
+<g stroke="#392f2b" stroke-width="3" fill="none"><path d="M312 149q12 10 13-4 3 14 14 3"/><circle cx="277" cy="109" r="27"/><circle cx="373" cy="109" r="27"/><path d="M304 108q21-14 42 0M250 105l-12-6m162 6 13-6"/></g>
+<path d="M248 85Q288 37 370 58L409 48Q372 25 320 31Q262 26 248 85" fill="#196d5b"/><path d="M272 61Q333 26 397 52Q401 63 388 65Q337 50 272 61" fill="#285849"/><circle cx="316" cy="30" r="6" fill="#174d41"/>
+<path fill="#ffb898" d="M247 133q17-6 20 4t-20 3M384 134q20-9 21 1t-21 5"/>
+<path d="M244 178Q275 162 326 193Q370 161 406 174L403 244 326 263 243 242Z" fill="#fff8d9" stroke="#694932" stroke-width="3"/>
+<path d="M230 183L316 199Q325 196 335 199L418 179 408 252 326 272 242 256Z" fill="#295691" stroke="#213956" stroke-width="4" stroke-linejoin="round"/>
+<path d="M327 201v68M249 199l52 10m-50 0 31 6" stroke="#79a4cc" stroke-width="4" stroke-linecap="round"/>
+<path fill="#ffda76" d="M373 204l5 10 12 1-9 9 3 13-11-6-11 6 3-13-10-9 13-1Z"/>
+<g fill="#9b4630"><ellipse cx="240" cy="226" rx="20" ry="18"/><ellipse cx="410" cy="226" rx="20" ry="18"/><ellipse cx="267" cy="264" rx="27" ry="15"/><ellipse cx="390" cy="264" rx="27" ry="15"/></g>
+<g transform="translate(108 195)"><path d="M14 22l-19 1 13 10Q1 55 43 50Q76 45 61 14Q34-14 14 22" fill="#ffda5e"/><path d="M57 15l18 8-17 5" fill="#dc562c"/><circle cx="46" cy="18" r="3.7" fill="#453228"/><path d="M10 25Q40 18 34 31Q17 43 10 25" fill="#efa832"/><path d="M23 49v9m17-10v10" stroke="#534430" stroke-width="3"/></g>
+<path d="M104 263h81m-73 10h79" stroke="#b14c39" stroke-width="11" stroke-linecap="round"/><path d="M102 253h76" stroke="#25486e" stroke-width="12" stroke-linecap="round"/><path d="M101 253h65m-61 10h68m-62 10h64" stroke="#fff1c7" stroke-width="5"/>
+<g transform="translate(116 134) rotate(-7)"><path d="M0 0q0-15 17-15h36Q71-15 71 0v13q0 15-15 15H30L19 40V28Q0 28 0 12Z" fill="#fff"/><text x="12" y="17" font-size="27" font-weight="bold" font-family="Verdana,sans-serif" fill="#186654">Aa</text></g>
+<use href="#daisy" transform="translate(473 264) scale(.74)"/><use href="#daisy" transform="translate(527 235) scale(.46)"/><use href="#daisy" transform="translate(79 262) scale(.6)"/><use href="#daisy" transform="translate(569 282) scale(.8)"/>
+</svg>

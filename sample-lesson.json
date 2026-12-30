@@ -1,0 +1,147 @@
+{
+  "version": 1,
+  "lessons": [
+    {
+      "id": "u1",
+      "version": 1,
+      "book": "Power Up",
+      "level": "3",
+      "unit": "Unit 1",
+      "title": "Practice time",
+      "goal": "用 was / were 描述过去的情景，用 could 说出当时会做的事。",
+      "video": "./lesson.webm",
+      "words": [
+        {
+          "id": "w1",
+          "word": "park",
+          "meaning": "公园",
+          "audio": "./audio-0.wav"
+        },
+        {
+          "id": "w2",
+          "word": "ball",
+          "meaning": "球",
+          "audio": "./audio-1.wav"
+        },
+        {
+          "id": "w3",
+          "word": "jump",
+          "meaning": "跳跃",
+          "audio": "./audio-2.wav"
+        },
+        {
+          "id": "w4",
+          "word": "catch",
+          "meaning": "接住",
+          "audio": "./audio-3.wav"
+        },
+        {
+          "id": "w5",
+          "word": "practice",
+          "meaning": "练习",
+          "audio": "./audio-4.wav"
+        }
+      ],
+      "lines": [
+        {
+          "id": "s1",
+          "text": "Yesterday, Mia and I were at the park.",
+          "zh": "昨天，米娅和我在公园里。",
+          "audio": "./audio-5.wav"
+        },
+        {
+          "id": "s2",
+          "text": "I was slow. I could jump, but I could not catch the ball.",
+          "zh": "我动作很慢。虽然我能跳起来，但我接不住球。",
+          "audio": "./audio-6.wav"
+        },
+        {
+          "id": "s3",
+          "text": "What did you do next?",
+          "zh": "接下来你们做了什么？",
+          "audio": "./audio-7.wav"
+        },
+        {
+          "id": "s4",
+          "text": "We had more practice. Then I caught the ball!",
+          "zh": "我们又练了一会儿。然后我就接住球了！",
+          "audio": "./audio-8.wav"
+        },
+        {
+          "id": "s5",
+          "text": "Could you catch the ball?",
+          "zh": "你当时能接住球吗？",
+          "audio": "./audio-9.wav"
+        },
+        {
+          "id": "s6",
+          "text": "Yes, I could!",
+          "zh": "是的，我能！",
+          "audio": "./audio-10.wav"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Mia and I ___ at the park.",
+          "options": [
+            "was",
+            "were",
+            "is"
+          ],
+          "answer": "were",
+          "skill": "复数主语与 were",
+          "explain": "Mia and I 是两个人，可以换成 we，过去时用 were。"
+        },
+        {
+          "id": "q2",
+          "prompt": "I ___ slow yesterday.",
+          "options": [
+            "was",
+            "were",
+            "am"
+          ],
+          "answer": "was",
+          "skill": "单数主语与 was",
+          "explain": "yesterday 提示过去时间，I 后面用 was。"
+        },
+        {
+          "id": "q3",
+          "prompt": "过去我会跳。I ___ jump.",
+          "options": [
+            "am",
+            "does",
+            "could"
+          ],
+          "answer": "could",
+          "skill": "用 could 描述能力",
+          "explain": "could 表示过去能做的事，后面加动词原形。"
+        },
+        {
+          "id": "q4",
+          "prompt": "Where were they yesterday?",
+          "options": [
+            "At school",
+            "At the park",
+            "At home"
+          ],
+          "answer": "At the park",
+          "skill": "提取地点",
+          "explain": "第一句中的 at the park 说明了地点。"
+        },
+        {
+          "id": "q5",
+          "prompt": "What ___ you do yesterday?",
+          "options": [
+            "did",
+            "do",
+            "are"
+          ],
+          "answer": "did",
+          "skill": "过去时特殊疑问句",
+          "explain": "过去做了什么用 What did you do 提问。"
+        }
+      ]
+    }
+  ]
+}
